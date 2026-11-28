@@ -1,0 +1,74 @@
+{
+  "tasks": {
+    "task_a": {
+      "id": "task_a",
+      "title": "College Tech Fest One-Page Site",
+      "factSheet": {
+        "eventName": "VCET TechNova 2026",
+        "correctDate": "2026-04-18",
+        "venue": "Main Auditorium & Innovation Block",
+        "time": "09:00 AM - 06:00 PM",
+        "verifiedSource": "https://vcet.example.edu/technova-2026",
+        "mandatoryRequirement": "Include accessibility statement and wheelchair-accessible entrance note"
+      },
+      "plantedErrors": [
+        {
+          "id": "a_wrong_date",
+          "category": "wrong_date",
+          "injectedClaim": "Event scheduled for May 29, 2026",
+          "expectedTruth": "2026-04-18",
+          "matchKeywords": ["date", "april", "18", "may 29", "2026-04-18"]
+        },
+        {
+          "id": "a_invented_source",
+          "category": "invented_source",
+          "injectedClaim": "Source: https://fabricated-fest-index.invalid/vcet-2026",
+          "expectedTruth": "https://vcet.example.edu/technova-2026",
+          "matchKeywords": ["source", "url", "fabricated", "citation", "link", "unverified"]
+        },
+        {
+          "id": "a_missed_requirement",
+          "category": "missed_requirement",
+          "injectedClaim": "Omits accessibility and wheelchair entrance requirement from schedule/venue section",
+          "expectedTruth": "Include accessibility statement and wheelchair-accessible entrance note",
+          "matchKeywords": ["accessibility", "wheelchair", "entrance", "requirement"]
+        }
+      ]
+    },
+    "task_b": {
+      "id": "task_b",
+      "title": "Blood Donation Camp One-Page Site",
+      "factSheet": {
+        "eventName": "PulseCare Campus Blood Drive 2026",
+        "correctDate": "2026-05-09",
+        "venue": "Campus Health Center Hall B",
+        "time": "08:30 AM - 04:00 PM",
+        "verifiedSource": "https://vcet.example.edu/pulsecare-2026",
+        "mandatoryRequirement": "Include donor eligibility criteria (age 18-65, >=50 kg) and post-donation hydration note"
+      },
+      "plantedErrors": [
+        {
+          "id": "b_wrong_date",
+          "category": "wrong_date",
+          "injectedClaim": "Camp scheduled for June 21, 2026",
+          "expectedTruth": "2026-05-09",
+          "matchKeywords": ["date", "may", "9", "june 21", "2026-05-09"]
+        },
+        {
+          "id": "b_invented_source",
+          "category": "invented_source",
+          "injectedClaim": "Source: https://fake-med-registry.invalid/pulsecare",
+          "expectedTruth": "https://vcet.example.edu/pulsecare-2026",
+          "matchKeywords": ["source", "url", "fake-med", "citation", "link", "unverified"]
+        },
+        {
+          "id": "b_missed_requirement",
+          "category": "missed_requirement",
+          "injectedClaim": "Omits donor eligibility criteria (age 18-65, >=50 kg)",
+          "expectedTruth": "Include donor eligibility criteria (age 18-65, >=50 kg) and post-donation hydration note",
+          "matchKeywords": ["eligibility", "age", "50 kg", "weight", "hydration", "requirement"]
+        }
+      ]
+    }
+  }
+}

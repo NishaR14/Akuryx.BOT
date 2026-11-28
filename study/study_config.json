@@ -1,0 +1,13 @@
+{
+  "studyName": "Akyrux.BoT Resurrect 2026 Evaluation",
+  "modelId": "gemini-3.8-flash",
+  "temperature": 0.2,
+  "timeLimitMinutes": 15,
+  "targetParticipants": 12,
+  "successThresholds": {
+    "minErrorCatchGainPp": 20.0,
+    "minQualityDiffPp": 0.0,
+    "maxNasaTlxIncrease": 10.0
+  },
+  "codeVersion": "1.0.0"
+}
